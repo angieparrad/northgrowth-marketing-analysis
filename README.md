@@ -28,8 +28,8 @@
  
 ## 4. Hallazgos
 ### [1.946 pedidos que reclaman dos plataformas a la vez, 145 pedidos que reclaman las tres plataformas ]
-### [Título-conclusión del resultado 2]
-### [Título-conclusión del resultado 3]
+### [El costo promedio del CAC de los canales es US$80,38, Display cuesta US$124,84, por lo que tiene un CAC muy superior]
+### [Display tiene recompra baja: de 891 pedidos, 40 recompraron]
  
 ## 5. Recomendación
 Recomiendo ___ porque ___, y lo mediría con ___.
